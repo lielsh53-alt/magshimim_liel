@@ -1,0 +1,21 @@
+# Visual Studio user & build artifacts
+*.vcxproj.user
+*.user
+*.suo
+*.sln.docstates
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.exe
+*.ilk
+*.pdb
+*.obj
+
+# Test / checker / temporary files
+ex5.log
+*.log
+results.json
+*Checker.txt
+temp123/
